@@ -43,10 +43,8 @@ def usd(v):
 
 
 rel = f2["release"]
-post_paras = (ROOT / "sources/linkedin_post.txt").read_text().split("\n\n")[1:]
 T = {
     # the post and the release
-    "post_headline": f2["post"]["headline"],
     "harness_paragraph": rel["harness_paragraph"],
     "results_sentence": rel["results_sentence"],
     "chart_footnote": rel["chart_footnote"],
@@ -54,8 +52,6 @@ T = {
     "label_after": rel["chart_labels"]["after"],
     "pr_footnote": rel["pull_request_footnote"],
     "release_url": rel["url"],
-    "lyceum_title": f2["lyceum"]["title"].split(" | ")[0],
-    "lyceum_desc": f2["lyceum"]["description"],
     # chart numbers
     "last": str(n["last_week"]),
     "peak_w": str(n["cost_peak_week"]),
@@ -121,8 +117,7 @@ data = {
     "cost": f2["series"]["cost_per_pr"], "measure": f2["series"]["cost_measure"],
     "pc": f2["series"]["cost_per_contributor"], "last": n["last_week"], "peak": n["cost_peak_week"],
     "claims": f2["claims"],
-    "mentions": {k: [x for x in v if x != f3["quotes"]["separation"]] for k, v in f3["mentions"].items()}, "post": post_paras,
-    "f0": n["estimate_factor_for_no_change_since_w1"],
+    "mentions": {k: [x for x in v if x != f3["quotes"]["separation"]] for k, v in f3["mentions"].items()},     "f0": n["estimate_factor_for_no_change_since_w1"],
 }
 
 tpl = (ROOT / "page/template.html").read_text()

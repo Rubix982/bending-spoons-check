@@ -1,9 +1,5 @@
 {
- "post": {
-  "author": "Magnus Grünewald, CEO at Lyceum",
-  "date": "about 2026-12-07 (shown as 5h on 2026-12-07)",
-  "headline": "Bending Spoons AI coding spend is down 90%"
- },
+ "headline": "AI coding spend is down 90%",
  "release": {
   "title": "Bending Spoons Announces Q3 2026 Results",
   "date": "2026-11-19",
@@ -18,11 +14,6 @@
    "after": "Heavier reliance on open-weights, self-hosted models"
   },
   "page": 4
- },
- "lyceum": {
-  "title": "Run open models on serverless and dedicated GPUs | Lyceum",
-  "description": "Sovereign European AI inference for open-source models. Pay per token through one API, then move to dedicated GPUs as you grow.",
-  "mentions_bending_spoons": false
  },
  "series": {
   "weeks": [
@@ -333,55 +324,15 @@
  "claims": [
   {
    "id": "spend",
-   "post": "Bending Spoons AI coding spend is down 90%",
+   "claim": "Bending Spoons' AI coding spend is down 90%",
    "verdict": "narrower",
    "source": "Since the beginning of 2026, we have increased the number of pull requests⁵ per Spooner software engineer more than fourfold while reducing inference cost per pull request by roughly half, and by over 90% from mid-year peak levels.",
    "note": "The release reports cost per pull request, never spend. Multiplying its two charts gives inference cost per contributor: down 90.5% from its week-32 peak, and 2.49× its week-1 level. And from week 32 the chart counts GPU costs; it doesn't say it counts the people and the rest of the infrastructure that run the models.",
    "numbers": {}
   },
   {
-   "id": "revenue",
-   "post": "They're on pace for over $3B in revenue this year",
-   "verdict": "matches",
-   "source": "Revenue of $3.07 billion to $3.09 billion, implying year-over-year organic growth of 4% at the midpoint",
-   "note": "The full-year forecast. Most of the growth is bought: Q3 revenue rose 125%, organic growth was 3%.",
-   "numbers": {}
-  },
-  {
-   "id": "engineers",
-   "post": "have 400+ engineers",
-   "verdict": "not_in_source",
-   "source": null,
-   "note": "The release gives no engineer count. The figure appears in a post on X by Federico Simionato (\"Our SWE team is 400+ people\"), seen only as a search engine indexes it; X would not load it for us.",
-   "numbers": {}
-  },
-  {
-   "id": "harness",
-   "post": "they built their own AI harness",
-   "verdict": "matches",
-   "source": "we continued improving our proprietary AI harness. It is built on open-source components",
-   "note": "Proprietary, built on open-source parts.",
-   "numbers": {}
-  },
-  {
-   "id": "open",
-   "post": "moved most of their daily coding tasks to open-weight models",
-   "verdict": "matches",
-   "source": "Available models include a range of self-hosted, open-weight models, which we use for most tasks.",
-   "note": "The release says most tasks, and that the open-weight models are self-hosted.",
-   "numbers": {}
-  },
-  {
-   "id": "fraction",
-   "post": "saving closed models for only a fraction of the workloads",
-   "verdict": "narrower",
-   "source": "For the most complex or highest-stakes tasks—and to supervise less advanced models—we use more expensive, closed-weight models.",
-   "note": "Closed models also supervise the open ones. The release gives no share, so \"only a fraction\" is the post's.",
-   "numbers": {}
-  },
-  {
    "id": "per_pr",
-   "post": "inference cost per PR dropped 90% from their mid-year peak",
+   "claim": "Inference cost per pull request fell 90% from a mid-year peak",
    "verdict": "matches",
    "source": "Since the beginning of 2026, we have increased the number of pull requests⁵ per Spooner software engineer more than fourfold while reducing inference cost per pull request by roughly half, and by over 90% from mid-year peak levels.",
    "note": "Week 32 (7.754) to week 42 (0.567): -92.7%. The peak is the first week measured from GPU costs.",
@@ -389,42 +340,59 @@
   },
   {
    "id": "prs",
-   "post": "while PRs went up 4x",
+   "claim": "Pull requests went up 4×",
    "verdict": "matches",
    "source": "Since the beginning of 2026, we have increased the number of pull requests⁵ per Spooner software engineer more than fourfold while reducing inference cost per pull request by roughly half, and by over 90% from mid-year peak levels.",
-   "note": "Per engineer, since January: 4.4× in week 42 (4.133× on the smoothed trend). From the peak week it is 1.3×; the post pairs the 4× with a 90% that starts 31 weeks later.",
+   "note": "Per engineer, since January: 4.4× in week 42 (4.133× on the smoothed trend). From the peak week it is 1.3×, so quoted next to the 90%, the 4× starts 31 weeks earlier.",
+   "numbers": {}
+  },
+  {
+   "id": "engineers",
+   "claim": "It has 400+ engineers",
+   "verdict": "not_in_source",
+   "source": null,
+   "note": "The release gives no engineer count.",
+   "numbers": {}
+  },
+  {
+   "id": "revenue",
+   "claim": "It is on pace for over $3B in revenue this year",
+   "verdict": "matches",
+   "source": "Revenue of $3.07 billion to $3.09 billion, implying year-over-year organic growth of 4% at the midpoint",
+   "note": "The full-year forecast. Most of the growth is bought: Q3 revenue rose 125%, organic growth was 3%.",
+   "numbers": {}
+  },
+  {
+   "id": "harness",
+   "claim": "It built its own AI harness",
+   "verdict": "matches",
+   "source": "we continued improving our proprietary AI harness. It is built on open-source components",
+   "note": "Proprietary, built on open-source parts.",
+   "numbers": {}
+  },
+  {
+   "id": "open",
+   "claim": "It moved most coding tasks to open-weight models",
+   "verdict": "matches",
+   "source": "Available models include a range of self-hosted, open-weight models, which we use for most tasks.",
+   "note": "The release says most tasks, and that the open-weight models are self-hosted.",
+   "numbers": {}
+  },
+  {
+   "id": "fraction",
+   "claim": "It keeps closed models for only a fraction of the work",
+   "verdict": "narrower",
+   "source": "For the most complex or highest-stakes tasks—and to supervise less advanced models—we use more expensive, closed-weight models.",
+   "note": "Closed models also supervise the open ones, and the release gives no share of the work for either kind.",
    "numbers": {}
   },
   {
    "id": "swap",
-   "post": "They keep the same harness and just swap the models underneath whenever something better comes out.",
+   "claim": "It swaps the models underneath whenever something better comes out",
    "verdict": "not_in_source",
    "source": "Our model-agnostic harness keeps us independent of any single third-party vendor.",
    "note": "Consistent with a model-agnostic harness, but the release doesn't say models are swapped as better ones appear.",
    "numbers": {}
-  },
-  {
-   "id": "ready",
-   "post": "open models are ready for production at scale",
-   "verdict": "opinion",
-   "source": null,
-   "note": "The author's view. Lyceum sells open-model inference: \"Run open models on serverless and dedicated GPUs\". The comparison behind the \"closed-API tax\" sets a full API price against GPU costs.",
-   "numbers": {}
-  }
- ],
- "left_out_by_the_post": [
-  {
-   "what": "cost per pull request since January",
-   "release": "reducing inference cost per pull request by roughly half",
-   "chart": -43.4
-  },
-  {
-   "what": "the chart's footnote",
-   "release": "Estimated cost based on average API per token pricing from third-party vendors. Actual cost based on GPU costs. Data for week 30 and week 31 unavailable as we updated our tracking capabilities"
-  },
-  {
-   "what": "the left-hand chart",
-   "release": "Pull requests per contributor"
   }
  ]
 }

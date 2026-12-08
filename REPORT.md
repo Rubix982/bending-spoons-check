@@ -1,7 +1,7 @@
 # A note for Bending Spoons' investor relations team
 
-On 7 December 2026 a LinkedIn post summed up page 4 of your Q3 2026 results release as "Bending Spoons AI coding
-spend is down 90%". We checked the post against the release, and read the two charts on page 4 marker by marker.
+Page 4 of your Q3 2026 results release has been summed up as "AI coding spend is down 90%". We checked that
+against the release, and read the two charts on page 4 marker by marker.
 Nothing here was reviewed by Bending Spoons; this is what we did and what we would like to ask.
 
 ## What we read
@@ -21,7 +21,7 @@ Nothing here was reviewed by Bending Spoons; this is what we did and what we wou
 | Product: inference cost per contributor | 1.00 | 26.3 | 2.50 | 2.5× | −90.5% |
 
 The release's sentence ("more than fourfold", "roughly half", "over 90% from mid-year peak levels") agrees with its
-charts. The post's headline speaks of spend, which the release doesn't; read as cost per contributor, it holds from
+charts. The summary speaks of spend, which the release doesn't; read as cost per contributor, it holds from
 week 32 and not from week 1.
 
 The two sides of the chart also count different things. Up to week 29 the cost is an API price, which includes the
