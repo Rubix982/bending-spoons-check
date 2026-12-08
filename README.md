@@ -17,17 +17,21 @@ them week by week gives inference cost per contributor, which is:
 
 ![The opening of the page: why the cost fell, as the release tells it, and the two charts multiplied, compared with week 1](docs/hero.png)
 
-Three more things the charts show:
+Four more things the charts show:
 - The cost line changes measure at week 30. Up to week 29 it's an estimate from average third-party API prices; from
   week 32 it's GPU costs; weeks 30 and 31 are missing. The 92.7% fall from the peak is measured on GPU costs at both
   ends, but the release's "roughly half" since January compares a GPU bill with an estimate.
+- The two sides count different things. An API price includes the model makers' chips, power, staff and margin;
+  "GPU costs" doesn't say it counts the people and the rest of the infrastructure that run the models in-house. The
+  first week on Bending Spoons' own GPUs cost as much per pull request as the last week on APIs (7.75 against 7.55);
+  the fall came over the next 10 weeks.
 - "Roughly half" rests on the last week: −43% at week 42, −30% at week 41, −6% at week 38.
 - The post's "90% ... while PRs went up 4x" pairs a fall counted from week 32 with a rise counted from week 1.
 
 ![The ruler explorer: if January's real cost was 43% below the estimate, cost per pull request hasn't fallen since January](docs/ruler.png)
 
 The page: [Open Concept Lab](https://rubix982.github.io/open-concept-lab/demos/bending-spoons-check/index.html).
-Questions for Bending Spoons are in [REPORT.md](REPORT.md).
+Six questions for Bending Spoons are in [REPORT.md](REPORT.md).
 
 ## The checks
 

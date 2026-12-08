@@ -336,7 +336,7 @@
    "post": "Bending Spoons AI coding spend is down 90%",
    "verdict": "narrower",
    "source": "Since the beginning of 2026, we have increased the number of pull requests⁵ per Spooner software engineer more than fourfold while reducing inference cost per pull request by roughly half, and by over 90% from mid-year peak levels.",
-   "note": "The release reports cost per pull request, never spend. Multiplying its two charts gives inference cost per contributor: down 90.5% from its week-32 peak, and 2.49× its week-1 level.",
+   "note": "The release reports cost per pull request, never spend. Multiplying its two charts gives inference cost per contributor: down 90.5% from its week-32 peak, and 2.49× its week-1 level. And from week 32 the chart counts GPU costs; it doesn't say it counts the people and the rest of the infrastructure that run the models.",
    "numbers": {}
   },
   {
@@ -408,7 +408,7 @@
    "post": "open models are ready for production at scale",
    "verdict": "opinion",
    "source": null,
-   "note": "The author's view. Lyceum sells open-model inference: \"Run open models on serverless and dedicated GPUs\".",
+   "note": "The author's view. Lyceum sells open-model inference: \"Run open models on serverless and dedicated GPUs\". The comparison behind the \"closed-API tax\" sets a full API price against GPU costs.",
    "numbers": {}
   }
  ],

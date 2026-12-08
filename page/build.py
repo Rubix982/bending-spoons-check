@@ -106,6 +106,9 @@ T = {
     # ISO weeks of the two purchase dates the release gives ("On September 4, 2026, we completed the acquisition of
     # Airtable"; Miro: "The acquisition closed on October 26, 2026."), checked against the release text by f3.
     "airtable_wk": str(__import__("datetime").date(2026, 9, 4).isocalendar()[1]),
+    "w_last_est": f"{100 * n['cost_last_estimated'] / 8:.1f}%",
+    "w_peak": f"{100 * n['cost_peak'] / 8:.1f}%",
+    "w_last": f"{100 * n['cost_last'] / 8:.1f}%",
     "rev25_w": f"{100 * f3['revenue_q3']['2025'] / f3['revenue_q3']['2026']:.1f}%",
     "repo_link": f'<a href="{html.escape(repo)}">Code and data</a>' if repo else "",
     "label_before_js": json.dumps(rel["chart_labels"]["before"]),

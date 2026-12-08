@@ -148,7 +148,8 @@ def claim(cid, text, verdict, source, note, numbers=None):
 claim("spend", "Bending Spoons AI coding spend is down 90%", "narrower",
       out["release"]["results_sentence"],
       "The release reports cost per pull request, never spend. Multiplying its two charts gives inference cost per "
-      "contributor: down {a}% from its week-{pw} peak, and {b}× its week-1 level.".format(
+      "contributor: down {a}% from its week-{pw} peak, and {b}× its week-1 level. And from week {pw} the chart counts "
+      "GPU costs; it doesn't say it counts the people and the rest of the infrastructure that run the models.".format(
           a=-n["per_contrib_change_since_peak_pct"], pw=n["per_contrib_peak_week"], b=n["per_contrib_change_since_w1_x"]))
 claim("revenue", "They're on pace for over $3B in revenue this year", "matches",
       q("release", "Revenue of $3.07 billion to $3.09 billion, implying year-over-year organic growth of 4% at the midpoint"),
@@ -180,7 +181,8 @@ claim("swap", "They keep the same harness and just swap the models underneath wh
       "not_in_source", q("release", "Our model-agnostic harness keeps us independent of any single third-party vendor."),
       "Consistent with a model-agnostic harness, but the release doesn't say models are swapped as better ones appear.")
 claim("ready", "open models are ready for production at scale", "opinion", None,
-      "The author's view. Lyceum sells open-model inference: \"" + out["lyceum"]["title"].split(" | ")[0] + "\".")
+      "The author's view. Lyceum sells open-model inference: \"" + out["lyceum"]["title"].split(" | ")[0] + "\". The "
+      "comparison behind the \"closed-API tax\" sets a full API price against GPU costs.")
 out["claims"] = C
 out["left_out_by_the_post"] = [
     {"what": "cost per pull request since January", "release": "reducing inference cost per pull request by roughly half",

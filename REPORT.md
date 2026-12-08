@@ -24,18 +24,25 @@ The release's sentence ("more than fourfold", "roughly half", "over 90% from mid
 charts. The post's headline speaks of spend, which the release doesn't; read as cost per contributor, it holds from
 week 32 and not from week 1.
 
+The two sides of the chart also count different things. Up to week 29 the cost is an API price, which includes the
+model makers' chips, power, staff and margin. From week 32 the footnote says "Actual cost based on GPU costs". And the
+switch alone didn't lower the cost: the first GPU week (7.75) cost as much per pull request as the last API week
+(7.55); the fall came over the next 10 weeks.
+
 ## Questions
 
 1. Does the cost marked "Actual" include the closed-weight models the harness still uses for the hardest tasks and to
    supervise, or only GPU costs?
-2. Are the GPUs paid for by the hour, or are they a fixed fleet whose cost is spread over more pull requests as use
+2. Does "GPU costs" include the people who serve, update and watch the open models, and the rest of the
+   infrastructure (power, storage, networking)? How many people work on the harness and the models?
+3. Are the GPUs paid for by the hour, or are they a fixed fleet whose cost is spread over more pull requests as use
    grows?
-3. What did week 1 cost on the invoices, compared with the estimate from average API prices? The "roughly half"
+4. What did week 1 cost on the invoices, compared with the estimate from average API prices? The "roughly half"
    since January depends on it: if January's real cost was 43% below the estimate, cost per pull request hasn't
    fallen since January.
-4. Did the typical pull request get smaller over the year? Cost per pull request falls if the same work is split
+5. Did the typical pull request get smaller over the year? Cost per pull request falls if the same work is split
    into more of them.
-5. Is a "contributor" (the chart's title) the same as a "Spooner software engineer" (the sentence), and how many were
+6. Is a "contributor" (the chart's title) the same as a "Spooner software engineer" (the sentence), and how many were
    there in week 1 and in week 42?
 
 Everything above can be rerun from this repository; see the README.
