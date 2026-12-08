@@ -1,0 +1,85 @@
+{
+ "source": "Bending Spoons S.p.A., Q3 2026 Results, 19 Nov 2026",
+ "revenue_q3": {
+  "2025": 346668000,
+  "2026": 780222000,
+  "change_pct": 125
+ },
+ "quotes": {
+  "growth": "Revenue grew by $434 million, or 125%, from Q3 2025 to Q3 2026, primarily driven by acquisitions.",
+  "acquired": "The businesses acquired from the start of Q3 2025 until the end of Q3 2026 are Airtable, AOL, Eventbrite, Harvest, MileIQ, Tractive, and Vimeo.",
+  "organic": "Organic revenue growth⁴ was 3% in Q3 2026, with Tractive and WeTransfer making the largest contributions.",
+  "separation": "The increase in operating expenses primarily reflects personnel costs associated with the ongoing operation of newly acquired businesses, and separation packages offered to team members in connection with the reorganizations of Airtable, AOL, Tractive, and Vimeo.",
+  "net_debt": "At the end of Q3 2026, net debt totaled $4.00 billion, and leverage ratio was 2.1×.",
+  "ipo": "During the quarter, net debt decreased by $187 million, primarily reflecting the $1.09 billion aggregate net proceeds from our initial public offering and $261 million of net cash from operating activities, partially offset by $1.21 billion of net cash paid for acquisitions.",
+  "forecast": "Revenue of $3.07 billion to $3.09 billion, implying year-over-year organic growth of 4% at the midpoint",
+  "mailchimp": "We entered into an agreement to acquire Mailchimp from Intuit for an enterprise value of $3.68 billion.",
+  "miro": "The acquisition closed on October 26, 2026.",
+  "airtable": "On September 4, 2026, we completed the acquisition of Airtable for an enterprise value of $1.29 billion.",
+  "listing": "Bending Spoons S.p.A. (Nasdaq: BSP) today announced its results for Q3 2026.",
+  "hq": "Milan, Italy | November 19, 2026"
+ },
+ "mentions": {
+  "Airtable": [
+   "We completed the acquisition of Airtable for an enterprise value of $1.29 billion.",
+   "Airtable is a collaborative platform where organizations build and run workflows and applications.",
+   "The businesses acquired from the start of Q3 2025 until the end of Q3 2026 are Airtable, AOL, Eventbrite, Harvest, MileIQ, Tractive, and Vimeo.",
+   "Airtable contributed $38 million to Q3 revenue.",
+   "The increase in operating expenses primarily reflects personnel costs associated with the ongoing operation of newly acquired businesses, and separation packages offered to team members in connection with the reorganizations of Airtable, AOL, Tractive, and Vimeo.",
+   "Other highlights On September 4, 2026, we completed the acquisition of Airtable for an enterprise value of $1.29 billion.",
+   "Both increases reflect a stronger outlook for businesses included in our prior guidance and contributions from Airtable and Miro.",
+   "Specifically, it includes a full quarter contribution from Airtable and Miro's contribution from October 26, but no contribution from the pending Mailchimp acquisition. ⁶ We have not provided forecasts of operating income or reconciliations of forecasted operating income to forecasted Adjusted Operating Income because, without unreasonable effort, we are unable to predict operating income and the amounts of the reconciling items with sufficient confidence."
+  ],
+  "AOL": [
+   "AOL. We substantially completed subscription pricing and packaging adjustments, migrated AOL's desktop properties to a new instance of the advertising technology stack, rolled out the new desktop email client to all users, and undertook extensive testing across advertising and user experience, with several experiments showing measurable increases in engagement and advertising yield.",
+   "The businesses acquired from the start of Q3 2025 until the end of Q3 2026 are Airtable, AOL, Eventbrite, Harvest, MileIQ, Tractive, and Vimeo.",
+   "The increase in operating expenses primarily reflects personnel costs associated with the ongoing operation of newly acquired businesses, and separation packages offered to team members in connection with the reorganizations of Airtable, AOL, Tractive, and Vimeo."
+  ],
+  "Eventbrite": [
+   "Eventbrite. We shipped approximately 30 product improvements during Q3, enhanced event discoverability by integrating with ChatGPT, introduced post-checkout advertising while further improving first-party advertising revenue, started piloting new subscription offerings for consumers and organizers, and reduced cloud infrastructure spend while simultaneously investing in capabilities that will improve technical robustness.",
+   "The businesses acquired from the start of Q3 2025 until the end of Q3 2026 are Airtable, AOL, Eventbrite, Harvest, MileIQ, Tractive, and Vimeo."
+  ],
+  "Harvest": [
+   "The businesses acquired from the start of Q3 2025 until the end of Q3 2026 are Airtable, AOL, Eventbrite, Harvest, MileIQ, Tractive, and Vimeo."
+  ],
+  "MileIQ": [
+   "The businesses acquired from the start of Q3 2025 until the end of Q3 2026 are Airtable, AOL, Eventbrite, Harvest, MileIQ, Tractive, and Vimeo."
+  ],
+  "Tractive": [
+   "Tractive. We completed the reorganization, migrated the business onto our proprietary technologies, reduced customer service backlog by 80% by leveraging automated workflows, introduced automatic walk detection, scratching alerts, and better health insights, launched Dog 6 XL Adventure for larger dogs, expanded distribution by signing five new insurance partners and a leading European supermarket chain, and reduced annualized marketing spend by over $10 million through the elimination of unprofitable campaigns.",
+   "The businesses acquired from the start of Q3 2025 until the end of Q3 2026 are Airtable, AOL, Eventbrite, Harvest, MileIQ, Tractive, and Vimeo.",
+   "Organic revenue growth⁴ was 3% in Q3 2026, with Tractive and WeTransfer making the largest contributions.",
+   "The increase in operating expenses primarily reflects personnel costs associated with the ongoing operation of newly acquired businesses, and separation packages offered to team members in connection with the reorganizations of Airtable, AOL, Tractive, and Vimeo."
+  ],
+  "Vimeo": [
+   "Vimeo. We continued to modernize the Vimeo experience and expand personalization options. We redesigned the OTT checkout flow, delivering an 11% increase in conversion to subscriptions in early testing, and embedded AI analytics in the enterprise offering. Median video transcoding time fell by 40% from the start to the end of Q3. Together with actions taken earlier in the year, the changes implemented in Q3 are expected to avoid more than $7 million of annual hosting costs.",
+   "The businesses acquired from the start of Q3 2025 until the end of Q3 2026 are Airtable, AOL, Eventbrite, Harvest, MileIQ, Tractive, and Vimeo.",
+   "The increase in operating expenses primarily reflects personnel costs associated with the ongoing operation of newly acquired businesses, and separation packages offered to team members in connection with the reorganizations of Airtable, AOL, Tractive, and Vimeo."
+  ],
+  "WeTransfer": [
+   "Organic revenue growth⁴ was 3% in Q3 2026, with Tractive and WeTransfer making the largest contributions.",
+   "At WeTransfer, we introduced end-to-end encrypted transfers for business customers, further strengthening the product as an enterprise-grade solution."
+  ],
+  "Remini": [
+   "Growth in these businesses was partly offset by a decline in Remini revenue."
+  ],
+  "Brightcove": [
+   "For example, we launched Brightcove Gen 2, which brings together a redesigned web video player, AI-generated live captions and universal translation, and AI-enabled agentic capabilities."
+  ],
+  "komoot": [
+   "At komoot, we introduced live tracking, which better positions the service to be used by running and cycling event organizers."
+  ],
+  "Miro": [
+   "We completed the acquisition of Miro for an enterprise value of $1.36 billion.",
+   "Miro supports teams as they brainstorm, plan, and execute projects together.",
+   "On September 10, 2026, we announced we had entered into an agreement to acquire Miro for an enterprise value of $1.36 billion.",
+   "Both increases reflect a stronger outlook for businesses included in our prior guidance and contributions from Airtable and Miro.",
+   "Specifically, it includes a full quarter contribution from Airtable and Miro's contribution from October 26, but no contribution from the pending Mailchimp acquisition. ⁶ We have not provided forecasts of operating income or reconciliations of forecasted operating income to forecasted Adjusted Operating Income because, without unreasonable effort, we are unable to predict operating income and the amounts of the reconciling items with sufficient confidence."
+  ],
+  "Mailchimp": [
+   "Key events that occurred subsequent to the end of Q3 2026: We entered into an agreement to acquire Mailchimp from Intuit for an enterprise value of $3.68 billion.",
+   "Mailchimp helps millions of businesses plan, execute, and optimize their email marketing campaigns.",
+   "Specifically, it includes a full quarter contribution from Airtable and Miro's contribution from October 26, but no contribution from the pending Mailchimp acquisition. ⁶ We have not provided forecasts of operating income or reconciliations of forecasted operating income to forecasted Adjusted Operating Income because, without unreasonable effort, we are unable to predict operating income and the amounts of the reconciling items with sufficient confidence."
+  ]
+ }
+}
