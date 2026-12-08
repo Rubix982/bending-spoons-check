@@ -32,7 +32,6 @@ Four more things the charts show:
 ![The ruler explorer: if January's real cost was 43% below the estimate, cost per pull request hasn't fallen since January](docs/ruler.png)
 
 The page: [Open Concept Lab](https://rubix982.github.io/open-concept-lab/demos/bending-spoons-check/index.html).
-Six questions for Bending Spoons are in [REPORT.md](REPORT.md).
 
 ## The checks
 
